@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar Convite</title>
+    <link rel="stylesheet" href="/style/index.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- PREVIEW -->
+    <div class="preview">
+        <div class="preview-card">
+            <img src="/assets/img/Brand.png" alt="Bolo">
+            
+        </div>
+    </div>
+
+    <!-- FORMULÁRIO -->
+    <div class="form-area">
+        <h2>Crie seu convite</h2>
+
+        <div class="section">
+            <h3>Sobre o evento</h3>
+
+            <label>Nome do seu evento:</label>
+            <input type="text">
+
+            <div class="row">
+                <div>
+                    <label>Início</label>
+                    <input type="date">
+                </div>
+
+                <div>
+                    <label>Fim</label>
+                    <input type="date">
+                </div>
+            </div>
+
+            <!-- BOTÕES TIPO -->
+            <label>Tipo</label>
+            <div class="toggle-group">
+                <input type="radio" id="presencial" name="tipo" checked>
+                <label for="presencial" class="toggle-btn">
+                    <span class="icon">📍</span> Presencial
+                </label>
+
+                <input type="radio" id="online" name="tipo">
+                <label for="online" class="toggle-btn">
+                    <span class="icon">💻</span> Online
+                </label>
+            </div>
+
+            <label>Local</label>
+            <input type="text">
+
+            <label>Descrição</label>
+            <textarea placeholder="Escreva os detalhes do evento"></textarea>
+        </div>
+
+        <div class="section">
+            <h3>Personalização</h3>
+
+            <label>Cor principal</label>
+            <div class="colors">
+                <span class="color pink"></span>
+                <span class="color purple"></span>
+                <span class="color blue"></span>
+                <span class="color green"></span>
+                <span class="color yellow"></span>
+                <span class="color orange"></span>
+            </div>
+
+            <label>Tema do evento</label>
+            <div class="grid-themes">
+                <div class="theme-card">Aniversário</div>
+                <div class="theme-card">Infantil</div>
+                <div class="theme-card">Casamento</div>
+                <div class="theme-card">Festa</div>
+                <div class="theme-card">Halloween</div>
+                <div class="theme-card">Natal</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3>Dados para contato</h3>
+
+            <label>Nome</label>
+            <input type="text">
+
+            <label>Email</label>
+            <input type="email">
+
+            <label>Telefone</label>
+            <input type="text" placeholder="(99) 99999-9999">
+        </div>
+
+        <!-- CHECKBOXES -->
+        <div class="checkbox-area">
+
+            <label class="checkbox">
+                <input type="checkbox" checked>
+                <span class="checkmark"></span>
+                Li e concordo com os <a href="#">Termos e Condições</a> e com a <a href="#">Política de Privacidade</a>
+            </label>
+
+            <label class="checkbox">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+                Aceito receber atualizações e promoções por e-mail
+            </label>
+
+            <label class="checkbox">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+                Aceito receber atualizações e promoções por SMS
+            </label>
+
+        </div>
+
+        <button class="generate-btn">Gerar convite</button>
+
+    </div>
+
+</div>
+
+</body>
+</html>
